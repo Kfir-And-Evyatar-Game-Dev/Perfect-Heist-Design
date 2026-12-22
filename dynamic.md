@@ -100,23 +100,23 @@
 
 ### 2.1 המפות
 
-המפות נוצרות מהסצנות של המשחק, עם מסלולי השומרים (כחול) וטווחי המצלמות (אדום). עיגול המצלמה מראה את הטווח המלא, ובמשחק קירות ודלתות סגורות חוסמים אותו.
+המפות הן צילומי מסך מהמשחק עצמו, עם מסלולי השומרים בכחול וטווחי המצלמות באדום. קירות ודלתות סגורות חוסמים את הטווחים. המספרים בצדדים הם הקואורדינטות, ומתחת לכל מפה רשום המיקום של כל עצם.
 
 **הדרכה**
 
-<img src="level-maps/map-tutorial.svg" alt="מפת השלב הדרכה" width="480">
+<img src="level-maps/screenshot-tutorial.png" alt="מפת השלב הדרכה" width="480">
 
 **קל: חנות התכשיטים**
 
-<img src="level-maps/map-easy.svg" alt="מפת השלב קל: חנות התכשיטים" width="720">
+<img src="level-maps/screenshot-easy.png" alt="מפת השלב קל: חנות התכשיטים" width="720">
 
 **בינוני: המוזיאון**
 
-<img src="level-maps/map-medium.svg" alt="מפת השלב בינוני: המוזיאון" width="720">
+<img src="level-maps/screenshot-medium.png" alt="מפת השלב בינוני: המוזיאון" width="720">
 
 **קשה: הבנק**
 
-<img src="level-maps/map-hard.svg" alt="מפת השלב קשה: הבנק" width="720">
+<img src="level-maps/screenshot-hard.png" alt="מפת השלב קשה: הבנק" width="720">
 
 אותן מפות כטקסט, להשוואה מהירה:
 
