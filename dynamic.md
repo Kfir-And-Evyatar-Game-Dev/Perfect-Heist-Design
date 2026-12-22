@@ -100,7 +100,25 @@
 
 ### 2.1 המפות
 
-המפות המלאות, עם מסלולי השומרים וטווחי הראייה, נוצרות מהסצנות: [הדרכה](level-maps/map-tutorial.svg) · [קל](level-maps/map-easy.svg) · [בינוני](level-maps/map-medium.svg) · [קשה](level-maps/map-hard.svg).
+המפות נוצרות מהסצנות של המשחק, עם מסלולי השומרים (כחול) וטווחי המצלמות (אדום). עיגול המצלמה מראה את הטווח המלא, ובמשחק קירות ודלתות סגורות חוסמים אותו.
+
+**הדרכה**
+
+<img src="level-maps/map-tutorial.svg" alt="מפת השלב הדרכה" width="480">
+
+**קל: חנות התכשיטים**
+
+<img src="level-maps/map-easy.svg" alt="מפת השלב קל: חנות התכשיטים" width="720">
+
+**בינוני: המוזיאון**
+
+<img src="level-maps/map-medium.svg" alt="מפת השלב בינוני: המוזיאון" width="720">
+
+**קשה: הבנק**
+
+<img src="level-maps/map-hard.svg" alt="מפת השלב קשה: הבנק" width="720">
+
+אותן מפות כטקסט, להשוואה מהירה:
 
 </div>
 
