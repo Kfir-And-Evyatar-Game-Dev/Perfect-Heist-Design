@@ -104,7 +104,7 @@
 
 **הדרכה**
 
-<img src="level-maps/screenshot-tutorial.png" alt="מפת השלב הדרכה" width="480">
+<img src="level-maps/screenshot-tutorial.png" alt="מפת השלב הדרכה" width="720">
 
 **קל: חנות התכשיטים**
 
